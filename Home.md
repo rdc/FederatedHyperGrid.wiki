@@ -8,11 +8,11 @@ With federation, the HyperGrid would possess a foundation for realizing its true
 
 ### What is Federation?
 
-The basic idea of a federation is for a group of regions to join together in order to acheive certain goals that were not possible as individual regions. While at the same time, each region maintains its own autonomy.
+The basic idea of a federation is for a group of regions to join together in order to achieve certain goals that were not possible as individual regions. While at the same time, each region maintains its own autonomy.
 
 ### The Goals
 
-Ever since the beginning of the HyperGrid, there have been two issues that have hindered its adoption: lack of permanance and lack of discovery.
+Ever since the beginning of the HyperGrid, there have been two issues that have hindered its adoption: lack of permanence and lack of discovery.
 
 Through the process of federation, our goal is to significantly improve **permanence** and **discovery** on the HyperGrid.
 
