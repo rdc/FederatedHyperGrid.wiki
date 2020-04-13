@@ -18,7 +18,7 @@ Through the process of federation, our goal is to significantly improve **perman
 
 ### Permanence
 
-When a HyperGrid region is taken offline by its owner, that region is unavailable until the owner brings the region back online. If the owner never brings the region back online, then that region is gone forever. Any listings that the region had in any of the HyperGrid directories have become bad links.
+When a HyperGrid region is taken offline by its owner, that region is unavailable until the owner brings the region back online. If the owner never brings the region back online, then that region is gone forever. Any listings that the region had in the HyperGrid directories have become bad links.
 
 Our federated solution will enable regions to completely eliminate downtime. Regions will remain accessible even when the region owners have discontinued their support for the regions.
 
