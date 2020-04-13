@@ -1,4 +1,4 @@
-Welcome to the FederatedHyperGrid wiki!
+## Welcome to the FederatedHyperGrid wiki!
 
 Since its creation in 2008, the HyperGrid as a **protocol** has matured. As a **platform**, the HyperGrid has been stable for many years. 
 
