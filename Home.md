@@ -24,7 +24,7 @@ Our federated solution will enable regions to completely eliminate downtime. Reg
 
 ### Discovery
 
-Its decentralized network model has provided the HyperGrid with countless advantages, but also carries with it one disadvantage: lack of discovery. Since there is no center to the network, there is no way of knowing exactly what regions are available.
+Its decentralized network model provides the HyperGrid with countless advantages, but also carries with it one disadvantage: lack of discovery. Since there is no center to the network, there is no way of knowing exactly what regions are available.
 
 Our federated solution will provide accurate, real-time statistics on all important metrics related to HyperGrid regions. It will also allow all of the content of each of the regions to be indexed and searched by keyword.
 
