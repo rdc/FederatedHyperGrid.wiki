@@ -14,9 +14,9 @@ The basic idea of a federation is for a group of regions to join together in ord
 
 Ever since the beginning of the HyperGrid, there have been two issues that have hindered its adoption: lack of permanance and lack of discovery.
 
-Through the process of federation, our goal is to significantly improve **permanance** and **discovery** on the HyperGrid.
+Through the process of federation, our goal is to significantly improve **permanence** and **discovery** on the HyperGrid.
 
-### Permanance
+### Permanence
 
 When a HyperGrid region is taken offline by its owner, that region is unavailable until the owner brings the region back online. If the owner never brings the region back online, then that region is gone forever and any listings that the region had in any of the HyperGrid directories have become a bad links.
 
@@ -24,9 +24,9 @@ Our federated solution will enable regions to completely eliminate downtime. Reg
 
 ### Discovery
 
-Its decentalized network model has provided the HyperGrid with countless advantages, but also carries with it one disadvantage: lack of discovery. Since there is no center to the network, there is no way of knowing exactly what regions are available.
+Its decentralized network model has provided the HyperGrid with countless advantages, but also carries with it one disadvantage: lack of discovery. Since there is no center to the network, there is no way of knowing exactly what regions are available.
 
-Our federated solution will provide acurate, real-time statistics on all important metrics related to HyperGrid regions. It will also allow all of the content of each of the regions to be indexed and searched by keyword.
+Our federated solution will provide accurate, real-time statistics on all important metrics related to HyperGrid regions. It will also allow all of the content of each of the regions to be indexed and searched by keyword.
 
 ### The Federation Layer
 
@@ -40,5 +40,5 @@ The Federation layer will be made up of interconnected nodes and will constitute
 
 ### The Incentive
 
-Each node on the Federtion layer will require real resources such as CPU cycles, RAM, and file storage. Node owners and operators will be compensated for these resources via daily payments disbursed via the Federated Financial Network (FFN).
+Each node on the Federation layer will require real resources such as CPU cycles, RAM, and file storage. Node owners and operators will be compensated for these resources via daily payments disbursed via the Federated Financial Network (FFN).
 
