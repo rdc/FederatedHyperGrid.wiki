@@ -32,11 +32,11 @@ Our federated solution will provide acurate, real-time statistics on all importa
 
 In simple terms, our solution is to create a second network layer to the HyperGrid network: the Federation layer.
 
-The new network layer will bring two new areas of functionality to the HyperGrid network: DLT based asset storage and granular operational information sharing between network nodes.
+The new network layer will bring two new areas of functionality to the HyperGrid network: [DLT](https://en.wikipedia.org/wiki/Distributed_ledger) based asset storage and granular operational information sharing between network nodes.
 
 ### The Nodes
 
-The Federation layer will be made up of interconnected nodes and will constitute their own network. The nodes will communicate with each other over a peer-to-peer network. Each node will also be connected to the HyperGrid network and to a DLT based financial network called the Federated Financial Network (FFN).
+The Federation layer will be made up of interconnected nodes and will constitute their own network. The nodes will communicate with each other over a peer-to-peer network. Each node will also be connected to the HyperGrid network and to a [DLT](https://en.wikipedia.org/wiki/Distributed_ledger) based financial network called the Federated Financial Network (FFN).
 
 ### The Incentive
 
