@@ -4,7 +4,7 @@ Since its creation in 2008, the HyperGrid as a **protocol** has matured. As a **
 
 Although, the HyperGrid as a **network** has remained underdeveloped. Until today, we have not seen any real federation within the HyperGrid network.
 
-With federation, the HyperGrid would posess a foundation for realizing its true potential.
+With federation, the HyperGrid would possess a foundation for realizing its true potential.
 
 ### What is Federation?
 
